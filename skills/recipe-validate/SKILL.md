@@ -1,7 +1,6 @@
 ---
 name: recipe-validate
 description: Orchestrate hypothesis validation through type-appropriate methods — prototypes, code analysis, market research, and expert review
-disable-model-invocation: true
 ---
 
 **Context**: Validate hypotheses using appropriate methods based on risk type. Invoke hypothesis-verifier for bias-free validation design. Record results in hypothesis files.

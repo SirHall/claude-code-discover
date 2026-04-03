@@ -1,7 +1,6 @@
 ---
 name: recipe-vision
 description: Define or update product vision, strategy, outcomes, and NSM
-disable-model-invocation: true
 ---
 
 **Context**: Create or update `docs/product/vision.md` with Product Outcomes, Business Outcomes, NSM, design principles, and strategic priorities.

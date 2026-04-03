@@ -1,7 +1,6 @@
 ---
 name: recipe-reflect
 description: Orchestrate structured reflection — update target artifacts with learnings, distill knowledge across hypotheses, and maintain INDEX.md
-disable-model-invocation: true
 ---
 
 **Context**: Drive the feedback loop by reflecting on outcomes, updating target artifacts, and distilling learnings across the knowledge pyramid (see product-principles skill for Tier definitions).

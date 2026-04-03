@@ -1,7 +1,6 @@
 ---
 name: recipe-discover
 description: Orchestrate Opportunity discovery and hypothesis generation through business and user perspectives
-disable-model-invocation: true
 ---
 
 **Context**: Discover Opportunities and generate hypotheses by combining business analysis (BMC/VPC/market) with user analysis (JTBD/pains/gains). Outputs Opportunity files and hypothesis files.

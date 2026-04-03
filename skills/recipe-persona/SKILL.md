@@ -1,7 +1,6 @@
 ---
 name: recipe-persona
 description: Create or update personas with demographic, contextual, JTBD, and behavioral data
-disable-model-invocation: true
 ---
 
 **Context**: Create or update persona files with demographics, context, JTBD, pains/gains, and behavioral patterns. Integrates existing codebase analysis when available.
